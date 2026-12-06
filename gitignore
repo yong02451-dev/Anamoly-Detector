@@ -1,0 +1,34 @@
+# Evidence and database: real host names, paths and command lines. Never commit.
+witness_events.db
+*.db
+*.evtx
+*.pf
+*.hve
+
+# Raw tool exports (the folders the README tells you to write them to)
+pecmd/
+shimcache/
+amcache/
+mft/
+*_output/
+*_PECmd_Output*.csv
+*_AppCompatCache.csv
+*_Amcache_*.csv
+mft.csv
+
+# Python / test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

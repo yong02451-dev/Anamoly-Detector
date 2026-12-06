@@ -1,0 +1,10 @@
+# Security blog posts to mine for abused/dropped file paths - one URL per line.
+# These came from public search results; confirm each still loads, and ADD YOUR OWN.
+# The fetcher honours robots.txt, waits between requests, and identifies itself,
+# so only list pages you are comfortable reading programmatically.
+https://thedfirreport.com/?p=46068
+https://trendmicro.com/en_us/research/24/l/darkgate-malware.html
+https://trendmicro.com/en_sg/research/25/a/lumma-stealers-github-based-delivery-via-mdr.html
+https://www.huntress.com/blog/advanced-persistent-threat-targeting-vietnamese-human-rights-defenders
+https://blogs.manageengine.com/uems/endpoint-central/qrswapper-malware-distributed-via-google-colab.html
+https://www.uptycs.com/blog/understanding-stealerium-malware-and-its-evasion-techniques
